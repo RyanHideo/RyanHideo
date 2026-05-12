@@ -1,7 +1,7 @@
-![version](https://img.shields.io/badge/versão-05/11/2025-informational) &nbsp;  
+![version](https://img.shields.io/badge/versão-12/05/2026-informational) &nbsp;  
 [![GitHub](https://img.shields.io/github/followers/RyanHideo?label=follow&style=social)](https://github.com/RyanHideo)
 
-# 🖥️ Ryan Hideo Ougaske (Oogakidev) - Desenvolvedor Full Stack
+# 🖥️ Ryan Ougaske (Oogakidev) - Desenvolvedor Full Stack
 
 🚀 Engenheiro apaixonado por construir sistemas robustos, escaláveis e melhorar a experiência do usuário  
 💡 Especializado no desenvolvimento de aplicações web escaláveis, integrações industriais e soluções IoT de alta disponibilidade  
