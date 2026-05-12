@@ -3,8 +3,8 @@
 
 # 🖥️ Ryan Hideo Ougaske (Oogakidev) - Desenvolvedor Full Stack
 
-🚀 Engenheiro apaixonado por construir sistemas robustos, escaláveis e melhorar a experiência do usuário/n
-💡 Especializado no desenvolvimento de aplicações web escaláveis, sistemas supervisórios, integrações industriais e soluções IoT de alta disponibilidade
+🚀 Engenheiro apaixonado por construir sistemas robustos, escaláveis e melhorar a experiência do usuário  
+💡 Especializado no desenvolvimento de aplicações web escaláveis, integrações industriais e soluções IoT de alta disponibilidade  
 💻 Stack principal: Java • Spring Boot • React • TypeScript • Python • PostgreSQL • Docker • Cloud & Arquitetura de Software
 
 ---
