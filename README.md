@@ -11,27 +11,16 @@
 
 ## 🧠 Sobre mim
 
-Sou Ryan Hideo Ougaske, desenvolvedor de software e estudante de Engenharia da Computação, atuando profissionalmente no desenvolvimento de sistemas para automação industrial, supervisão remota e monitoramento em tempo real.
+Sou Ryan Hideo Ougaske, desenvolvedor de software e estudante de Engenharia da Computação, atuando no desenvolvimento de sistemas para automação industrial, supervisão remota e monitoramento em tempo real.
 
-Atualmente trabalho na Sinapse Soluções & Automação Industrial, participando desde a arquitetura até o deploy e manutenção de aplicações utilizadas em ambientes industriais reais, incluindo sistemas de termometria, dashboards supervisórios, coleta de dados via CLP e integrações com dispositivos embarcados.
+Atualmente trabalho na Sinapse Soluções & Automação Industrial, participando do desenvolvimento, deploy e manutenção de aplicações industriais, incluindo sistemas supervisórios, termometria, integração com CLPs e dispositivos embarcados.
 
-Tenho forte foco em Back-End com Java e Spring Boot, desenvolvendo APIs REST seguras, sistemas multiusuário com autenticação JWT, integração com bancos PostgreSQL/MySQL e aplicações voltadas para alta disponibilidade e monitoramento operacional.
+Tenho foco em Back-End com Java e Spring Boot, desenvolvendo APIs REST seguras, autenticação JWT e aplicações escaláveis integradas a PostgreSQL/MySQL. Também atuo no desenvolvimento de dashboards modernos utilizando React + TypeScript.
 
-Também atuo no desenvolvimento de interfaces modernas utilizando React + TypeScript, criando dashboards em tempo real com gráficos, filtros, temas dinâmicos e visualização de dados industriais.
+Possuo experiência com Modbus TCP, CLPs Mitsubishi, Orange Pi/Raspberry Pi, Docker, Linux, Nginx, DigitalOcean e arquiteturas distribuídas para coleta de dados industriais.
 
-Além do desenvolvimento web, possuo experiência prática com:
+Busco evoluir constantemente em arquitetura de software, sistemas distribuídos e engenharia back-end, sempre priorizando soluções eficientes, organizadas e aplicáveis ao ambiente real.
 
-🔌 Integração industrial via Modbus TCP
-🧠 Comunicação com CLPs Mitsubishi
-🍊 Sistemas embarcados com Orange Pi/Raspberry Pi
-☁️ Deploy em nuvem utilizando DigitalOcean
-🐳 Containers Docker e Docker Compose
-🌐 Configuração de Nginx, SSL e ambientes Linux
-📊 Sistemas de leitura e monitoramento térmico em Python
-🔐 Segurança com Spring Security e JWT
-🛰️ Arquiteturas distribuídas para coleta de dados industriais
-
-Busco constantemente evoluir minhas habilidades em arquitetura de software, performance, sistemas distribuídos e engenharia de back-end, sempre priorizando soluções escaláveis, organizadas e aplicáveis ao ambiente real.
 
 ---
 
