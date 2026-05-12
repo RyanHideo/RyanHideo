@@ -26,7 +26,6 @@ Busco evoluir constantemente em arquitetura de software, sistemas distribuídos 
 
 ## 🛠️ Tecnologias & Ferramentas
 
-🛠️ Tecnologias & Ferramentas
 <div align="center"> <table> <thead> <tr> <th>💻 Back-end</th> <th>🎨 Front-end</th> <th>🗄️ Banco de Dados</th> <th>⚙️ DevOps & Infra</th> <th>🔌 Industrial & IoT</th> <th>🧰 Ferramentas</th> <th>📚 Estudando</th> </tr> </thead> <tbody> <tr> <td align="center">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50"/><br>Java
